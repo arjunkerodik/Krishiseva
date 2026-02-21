@@ -1,0 +1,5 @@
+{
+  "name": "KrishiSeva - AI Smart Farming",
+  "description": "AI-powered assistant for farmers with crop disease detection, mandi prices, weather reports, and community alerts. Supports Kannada and English with voice output.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
